@@ -1,4 +1,5 @@
 This project contains multiple scripts achieving specific tasks.
+
 ![image](https://github.com/henrionlo/netbox-nmap-scan/assets/139378145/5c998cbd-b099-44bc-a6b1-262848591b18)
 
 var.ini contains your Netbox URL and TOKEN.
