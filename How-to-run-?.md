@@ -13,9 +13,9 @@ This application imports the following modules.
 You'll need the minimum tested Python version `3.12.2`.
 It can be run on Windows or Linux. (both OS tested fine)
 
-It is better to run it on a server separated from Netbox, this server will need full access to your network (minimum PING + DNS).
+It is better to run it on a server separated from Netbox, this server will need full access to your network (or minimum PING + DNS).
 
-If you want the scan to run regularly or once, you'll need to run it from the bellow order:
+If you want the scan to run regularly (or once), you'll need to run it from the bellow order:
 1. netbox_retrieve.py
 2. nmap_scan_multi_dns.py
 3. nmap_compare.py
