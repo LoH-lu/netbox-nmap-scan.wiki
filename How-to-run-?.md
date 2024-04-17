@@ -1,0 +1,24 @@
+This application imports the following modules.
+
+`import csv`
+`import pynetbox`
+`import configparser`
+`import tqdm`
+`import requests`
+`import datetime`
+`import subprocess`
+`import os`
+`import concurrent.futures`
+
+You'll need the minimum tested Python version `3.12.2`.
+It can be run on Windows or Linux. (both OS tested fine)
+
+It is better to run it on a server separated from Netbox, this server will need full access to your network (minimum PING + DNS).
+
+If you want the scan to run regularly or once, you'll need to run it from the bellow order:
+1. netbox_retrieve.py
+2. nmap_scan_multi_dns.py
+3. nmap_compare.py
+4. netbox_push.py
+
+Make sure your ctronjob (or equivalent) wait for the precedent script to finish before starting.
