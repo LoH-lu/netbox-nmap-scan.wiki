@@ -15,6 +15,8 @@ It can be run on Windows or Linux. (both OS tested fine)
 
 It is better to run it on a server separated from Netbox, this server will need full access to your network (or minimum PING + DNS).
 
+In the var.ini, specify your Netbox URL (ex. http(s)://x.x.x.x/ or http(s)://netbox.domain/) and yout API token generated from Netbox.
+
 If you want the scan to run regularly (or once), you'll need to run it from the bellow order:
 1. netbox_retrieve.py
 2. nmap_scan_multi_dns.py
