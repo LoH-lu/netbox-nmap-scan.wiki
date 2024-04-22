@@ -26,8 +26,8 @@ Make sure your cronjob (or equivalent) wait for the precedent script to finish b
 In your Netbox instance:
 Create a new tag 'Disable Automatic Scanning'
 
-image
+![image](https://github.com/LoH-lu/netbox-nmap-scan/assets/139378145/4054d711-b701-473d-9fe0-8c11f956d85e)
 
 Create as well the tag 'autoscan', this will allow you to quickly know which IP Addresses has been added by the script.
 
-image
+![image](https://github.com/LoH-lu/netbox-nmap-scan/assets/139378145/61f4842a-b2e3-4f0b-a95e-99900f2c32af)
