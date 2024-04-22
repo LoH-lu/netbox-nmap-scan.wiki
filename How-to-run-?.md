@@ -23,6 +23,7 @@ If you want the scan to run regularly (or once), you'll need to run it from the 
 
 Make sure your cronjob (or equivalent) wait for the precedent script to finish before starting.
 
+In your Netbox instance:
 Create a new tag 'Disable Automatic Scanning'
 
 image
