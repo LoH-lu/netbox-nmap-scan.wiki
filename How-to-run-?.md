@@ -21,4 +21,12 @@ If you want the scan to run regularly (or once), you'll need to run it from the 
 3. nmap_compare.py
 4. netbox_push.py
 
-Make sure your ctronjob (or equivalent) wait for the precedent script to finish before starting.
+Make sure your cronjob (or equivalent) wait for the precedent script to finish before starting.
+
+Create a new tag 'Disable Automatic Scanning'
+
+image
+
+Create as well the tag 'autoscan', this will allow you to quickly know which IP Addresses has been added by the script.
+
+image
