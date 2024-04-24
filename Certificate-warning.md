@@ -4,6 +4,6 @@ If you get such kind of error, they can be safely ignore.
 Maybe you don't have a certificate configured on your Netbox server.
 You can bypass it by adding following to netbox_retrieve.py and netbox_push.py:
 
-`import urllib3
+`import urllib3`
 
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)`
+`urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)`
