@@ -33,3 +33,8 @@ Create a new tag 'Disable Automatic Scanning'
 Create as well the tag 'autoscan', this will allow you to quickly know which IP Addresses has been added by the script.
 
 ![image](https://github.com/LoH-lu/netbox-nmap-scan/assets/139378145/61f4842a-b2e3-4f0b-a95e-99900f2c32af)
+
+Create a Custom Fields in Customization for the 'scantime', this way you can quickly know when was the last time your IP Address has been reachable.
+![image](https://github.com/LoH-lu/netbox-nmap-scan/assets/139378145/0d37545a-9a6e-47b7-9def-8e0a94b611d1)
+![image](https://github.com/LoH-lu/netbox-nmap-scan/assets/139378145/804af81f-d82b-4cb2-9e65-407e4bce6029)
+![image](https://github.com/LoH-lu/netbox-nmap-scan/assets/139378145/71565431-94d6-42f3-99d6-afea252c67cb)
