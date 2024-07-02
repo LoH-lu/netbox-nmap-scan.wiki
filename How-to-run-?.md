@@ -13,6 +13,8 @@ This application imports the following modules.
 You'll need the minimum tested Python version `3.12.2`.
 It can be run on Windows or Linux. (both OS tested fine)
 
+You need as well to install nmap on you system (Windows or Linux)
+
 It is better to run it on a server separated from Netbox, this server will need full access to your network (or minimum PING + DNS).
 
 In the var.ini, specify your Netbox URL (ex. http(s)://x.x.x.x/ or http(s)://netbox.domain/) and your API token generated from Netbox.
