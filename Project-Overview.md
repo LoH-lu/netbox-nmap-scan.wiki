@@ -23,5 +23,5 @@ Scripts
 
 * netbox_push.py
 > Uploads comparison results to NetBox:
-> Updates the status of existing IPs if necessary.
-> Creates new IP entries in NetBox if they do not already exist.
+> > Updates the status of existing IPs if necessary.
+> > Creates new IP entries in NetBox if they do not already exist.
